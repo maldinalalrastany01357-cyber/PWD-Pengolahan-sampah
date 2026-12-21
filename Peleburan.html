@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <title>Tempat Pembuangan Akhir</title>
+    <link rel="stylesheet" href="file.css">
+</head>
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+<body>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
+<!-- Navbar -->
+<div class="nav-overflow" data-bs-toggle="nav-overflow">
+    <ul class="nav nav-pills">
+        <li class="nav-item">
+            <a class="nav-link active bg-success" aria-current="page" href="index.html">Beranda</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active bg-success" aria-current="page"href="index.html #Produk">Produk</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active bg-success" aria-current="page" href="index.html #Fasilitas">Fasilitas</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active bg-success" aria-current="page" href="index.html #Kontak">Kontak</a>
+        </li>
+        <li class="nav-item">
+            <button class="nav-link active bg-success" type="button" data-bs-toggle="menu" aria-expanded="false">
+                Pemrosesan
+            </button>
+            <div class="menu">
+                <a class="menu-item fg-body theme-success" href="Penampungan.html">Penampungan</a>
+                <a class="menu-item fg-body theme-success" href="#">Peleburan</a>
+                <a class="menu-item fg-body theme-success" href="Penguraian.html">Penguraian</a>
+                <a class="menu-item fg-body theme-success" href="Pengemasan.html">Pengemasan</a>
+            </div>
+        </li>
+        <li class="nav-item">
+            <button type="button" class="nav-link active bg-success" aria-current="page" data-bs-toggle="dialog" data-bs-target="#exampleDialog">
+                Anggota
+            </button>
+            <dialog class="dialog" id="exampleDialog" aria-labelledby="exampleDialogLabel">
+                <div class="dialog-header">
+                    <h1 class="dialog-title" id="exampleDialogLabel">Kelompok 4, Pengolahan Sampah</h1>
+                </div>
+                <div class="dialog-body">
+                    <p>Muhammad Aldinal Al-rastany, 202443501133</p>
+                    <p>Rafli Ihsan Nugraha, 202443501133</p>
+                    <p>Jundi Naufal Izzati, 202443501133</p>
+                    <p>Yanuar Mahardhika, 202443501133</p>
+                    <p>Raihan Havilah Jaya, 202443501133</p>
+                </div>
+                <div class="dialog-footer">
+                    <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Tutup</button>
+                </div>
+            </dialog>
+        </li>
+    </ul>
+</div>
+
+<!------------------------------------------------------Tampilan depan------------------------------------------------------>
+<section class="peleburan">
+    <div class="isi-peleburan1">
+        <h1>Peleburan</h1>
+            <p class="rounded-7">Sampah dicacah sesuai dengan jenisnya, jenis satu dengan jenis lainnya harus memiliki satu pada masing-masing, hal tersebut bertujuan untuk bahan dengan jenis sampah berbeda tidak tercampur dengan jenis bahan
+            sampah yang lain, sehingga mempermudah proses peleburan untuk dijadikan suatu produk.
+            </p>
+            <div class="lencana-produk">
+                <span class="badge theme-primary">Gambar Generatif AI : Gemini AI</span>
+            </div>
+        </div>
+        <div class="isi-peleburan2 rounded-7">
+            <img src="butiran.svg" width="500" height="500">
+        </div>
+    </div>
+</section>
+<!-----------------------------------------------------------Mesin------------------------------------------------------>
+<section class="mesin">
+    <div>
+        <h2><b>Pengolahan Bahan</b></h2>
+        <p>Pada proses ini, bahan-bahan yang berasal dari sampah yang bisa dimanfaatkan kembali seperti plastik, besi, kaleng, kaca dan hal lainnya yang serup
+            akan dihancurkan menjadi butiran kecil atau pun bahan semi utuh, yang natinya bahan-bahan tersebut menjadi dasar pembuatan produk daur ulang.
+        </p>
+    </div>
+    <div class="kolom-mesin">
+        <div class="grid grid-cols-2">
+            <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-autoplay="true">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="2000">
+                        <img src="peleburan.jpeg" class="d-block w-100 rounded-5">
+                    </div>
+                    <div class="carousel-item active" data-bs-interval="2000">
+                        <img src="pemanas.jpeg" class="d-block w-100 rounded-5">
+                    </div>
+                </div>
+                <div class="d-flex justify-content-between align-items-center">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="0" class="active" aria-current="true" aria-lable="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="1" aria-lable="Slide 2"></button>
+                    </div>
+                    <div>
+                        <button class="btn-icon btn-sm carousel-control-play-pause" type="button" data-bs-target="#carouselExampleAutoplaying" aria-lable="pause" data-bs-play-lable="play">
+                            <span class="carousel-icon-pause" aria-hidden="true"></span>
+                            <span class="carousel-icon-play" aria-hidden="true"></span>
+                        </button>
+                        <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                            <span class="carousel-icon-prev" aria-hidden="true"></span>
+                            <span class="visually-hidden">Sebelumnya</span>
+                        </button>
+                        <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                            <span class="carousel-icon-next" aria-hidden="true"></span>
+                            <span class="visually-hidden">Selanjutnya</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="deskripsi-peleburan">
+                <div class="row">
+                    <div class="col">
+                        <h3>1. Mesin Pencacah</h3>
+                        <p>Pertama untuk bahan dari sampah dijadikan sebagain bagian dari produk adalah dengan cara dicacah melalui mesin pencacah,
+                        segingga bahan berubah menjadi butiran-butiran halus yang nantinya akan dengan mudah untuk tahap selanjutnya
+                        </p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <h3>2. Mesin Pemanas</h3>
+                        <p>Kedua setlah bahan dimasukan ke mesin pencacah dan bahan tersebut berubah menjadi butiran-butiran kecil, selanjutnya adalah,
+                        bahan dimasukkan ke mesin pemanas, bertujuan untuk bahan yang berada di dalamnya, menjadi meleleh dan dapat dengan mudah untuk
+                        dibentuk, sehingga memiliki hasil yang lebih fleksibel dan sesusai bentuk
+                        </p>
+                    </div>
+                </div>
+             <div class="row">
+                    <div class="col">
+                        <h3>3. Semi Utuh</h3>
+                        <p>cara lain adalah dengan bahan dijadikan semi utuh, karena pada dasarnya, bahan sampah ini sudah membentuk sesuatu, sehingga dengan
+                        bahan bisa dilakukan pembuatan suatu produk tanpa perlu melalui pencacah dan pemanasan
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>    
+    </div>
+</section>
+<!---------------------------------------------------------jumlah------------------------------------------------------>
+<section class="jumlah row">
+    <div>
+        <h2><b>Jumlah Yang Dihasilkan</b></h2>
+        <p>Sebelum sampah berhasil menjadi sebuah produk, sampah-sampah tersebut harus melewati beberapa tahap, mulai dari pemisahan, 
+            pembersihan sampai pada akhirnya dilelehkan untuk menjadi bentuk yang fleksibel dan sesuai dengan keinginan, bahan-bahan yang didapat
+            dari sampah sebelumnya, akan menetukan berapa jumlah produk yang diciptakan,semakin banyak sampah, maka semakin banyak bahan
+            sehingga produk bisa diciptakan</p>
+    </div>
+    <div class="row align-items-center">
+        <div class="col">
+            <div class="card" style="width: 20rem;">
+                <img src="utuh.jpeg" class="card-image-top rounded-7">
+                <div class="card-body">
+                    <h3>1. Jumlah Sampah</h3>
+                     <p class="card-text">Awalnya sampah disimpan pada tempat penampungan dan dipisahkan sesuai jeninya, lalu sampah yang masih dalam tahap pembersihan dan belum dilakukan pencacahan, 
+                        sehingga menghasilkan berat yang lumyana termasuk beberapa berat yang belum dipisahkan, berikut hasilnya</p>
+                    <h4 id="sampah">Berat Sampah :</h4>
+                    <button type="button" class="btn-link theme-primary btn-sm" onclick="sampah()"><b>Menghasilkan</b></button>
+                </div>
+             </div>
+        </div>
+        <div class="col">
+            <div class="card" style="width: 20rem;">
+                <img src="jumlah.jpeg" class="card-image-top rounded-7">
+                <div class="card-body">
+                    <h3>2. Jumlah Olahan Bahan</h3>
+                    <p class="card-text">Sampah yang sudah dilakukan pembersihan dan pencacahan, 
+                        selanjutnya berubah menjadi butiran kecil yang akan dilelehkan di mesin pemanas, sehingga 10 Kg sampah, menghasilkan beberapa kg butiran, sebagai berikut</p>
+                    <h4 id="butiran">Berat Butiran :</h4>
+                    <button type="button" class="btn-link theme-primary btn-sm" onclick="butiran()"><b>Menghasilkan</b></button>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card" style="width: 20rem;">
+                <img src="produk.jpeg" class="card-image-top rounded-7">
+                <div class="card-body">
+                    <h3>3. Jumlah Produk</h3>
+                    <p class="card-text">Proses pemanasan sehingga butiran dapa dibentuk sesuai keinginan, 
+                        maka langkah selanjutnya adalah pembentukan bagian-bagian produk, sehingga 7 kg butiran, 
+                        menghasilkan beragam ukuran produk dan jumlahnya, berikut hasilnya</p>
+                    <h4 id="produk">Beragam produk :</h4>
+                    <button type="button" class="btn-link theme-primary btn-sm" onclick="produk()"><b>Menghasilkan</b></button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        function sampah()
+        {
+            document.getElementById("sampah").innerHTML="Berat Sampah : 10 Kg";
+        }
+        function butiran()
+        {
+            document.getElementById("butiran").innerHTML="Berat Butiran : 7 Kg";
+        }
+        function produk()
+        {
+            document.getElementById("produk").innerHTML="Beragam produk : 150 produk kecil, 100 produk sedang dan 25 produk besar";
+        }
+    </script>
+</section>
+    <footer>
+        <div>
+            <p>Created by <a href="">Aldinal</a> | &copy;2026 dan Gambar Generatif AI : Gemini AI</p>
+        </div>
+    </footer>
+</body>
+</html>
